@@ -1,9 +1,37 @@
 [
   {
-    "uid": "urn:uuid:journal-du-matin-init",
-    "updateDate": "2026-11-13T00:00:00.0Z",
-    "titleText": "Journal du matin",
-    "mainText": "Bonjour ! Ton journal du matin sera disponible ici chaque jour à partir de 8 heures.",
-    "redirectionUrl": "https://jbhelbert.github.io/journal-du-matin/"
+    "uid": "urn:uuid:b7df7fcf-ce6e-445a-9d6a-de214b511c4f",
+    "updateDate": "2026-12-15T15:21:58.0Z",
+    "titleText": "À la une",
+    "mainText": "Bonjour, voici ton journal du mardi 15 décembre 2026. Les faits marquants de la journée de lundi. En France, le Premier ministre Sébastien Lecornu a survécu à quatre motions de censure déposées par la gauche. La mieux votée a réuni 172 voix, alors qu'il en fallait 288. Il a aussitôt utilisé deux nouveaux 49.3 sur le budget. En Chine, un séisme a fait au moins 62 morts dans la province du Gansu. Au dernier bilan connu, 41 personnes étaient encore recherchées sous les décombres. Au sommet du G20, en Floride, Vladimir Poutine s'est dit ouvert à la paix, tout en niant avoir envahi l'Ukraine. Les dirigeants européens l'ont appelé à arrêter la guerre. De courtes trêves sont prévues pour les fêtes. À un peu plus de quatre mois de la présidentielle, Gabriel Attal reconnaît l'échec de la primaire de la droite et du centre, et maintient sa candidature. Enfin, Israël crée une commission d'enquête d'État sur l'attaque du 7 octobre 2023, que Benjamin Netanyahu avait refusée.",
+    "redirectionUrl": "https://claude.ai/artifact/DAfcx7q68FgLS3eQXZJoY4"
+  },
+  {
+    "uid": "urn:uuid:3756ac00-dea6-49fa-ab77-1e563dbd4e36",
+    "updateDate": "2026-12-15T15:21:58.0Z",
+    "titleText": "France et International",
+    "mainText": "En France, la tension reste vive à Nîmes après la mort de Valentin, 22 ans, tué à coups de couteau début décembre. Environ 500 personnes ont défilé dimanche, malgré l'interdiction et contre l'avis de la famille. La procureure est visée par des menaces de mort. À gauche, Le Nouvel Obs dénonce une récupération par l'extrême droite ; à droite, Europe 1 insiste sur la mobilisation contre la justice. Les hôpitaux, eux, redoutent une triple épidémie de grippe, de Covid et de bronchiolite pendant les fêtes. À Troyes, la justice annonce le démantèlement d'une escroquerie aux cryptomonnaies de 48 millions d'euros. À l'étranger, les États-Unis et l'Inde ont signé un accord commercial provisoire. L'Inde prévoit d'acheter pour 500 milliards de dollars de produits américains en cinq ans. Dans le détroit d'Ormuz, l'Iran affirme que cinq pétroliers ont heurté des mines. Londres accuse les services russes d'une cyberattaque contre son secteur de l'énergie. Et le Brésil perd le chef Raoni, grand défenseur de l'Amazonie.",
+    "redirectionUrl": "https://claude.ai/artifact/DAfcx7q68FgLS3eQXZJoY4"
+  },
+  {
+    "uid": "urn:uuid:935f5933-c917-42fc-9008-107234129070",
+    "updateDate": "2026-12-15T15:21:58.0Z",
+    "titleText": "Politique et Économie",
+    "mainText": "En politique, de nouvelles motions de censure seront débattues mercredi. L'adoption définitive du budget est attendue vendredi. À gauche, Le HuffPost estime que le pari du Premier ministre réussit grâce au Rassemblement national ; à droite, Europe 1 relaie ce parti, qui ne voit pas de raison de censurer. Pour la présidentielle, un sondage Elabe donne Marine Le Pen en tête du premier tour, avec 30 pour cent. Au second tour, David Lisnard ferait jeu égal avec elle. Un sondage n'est pas une prévision. En économie, le CAC 40 a perdu 0,17 pour cent, à 8 216 points. Stellantis a chuté de près de 6 pour cent, après l'annonce d'une baisse de production dans neuf usines nord-américaines. À New York, le S et P 500 a reculé de 1,2 pour cent. L'euro vaut environ 1 dollar et 7 cents, et le baril de Brent près de 85 dollars. La Banque centrale européenne se prononce jeudi. Les marchés attendent une hausse des taux.",
+    "redirectionUrl": "https://claude.ai/artifact/DAfcx7q68FgLS3eQXZJoY4"
+  },
+  {
+    "uid": "urn:uuid:3de307b5-a5e2-444e-a635-e6c0cc231bf1",
+    "updateDate": "2026-12-15T15:21:58.0Z",
+    "titleText": "Tech et IA",
+    "mainText": "L'intelligence artificielle s'est invitée au G20. Emmanuel Macron réclame une technologie sûre, encadrée par des normes internationales. Le Premier ministre britannique, Andy Burnham, veut négocier un accord de sécurité avec les États-Unis et la Chine, début 2027. Donald Trump, lui, préfère laisser les entreprises se contrôler elles-mêmes. Du côté des entreprises, OpenAI serait en retard sur ses objectifs de revenus, selon le Wall Street Journal. En novembre, son offre pour les professionnels était 42 pour cent en dessous de l'objectif. Ces chiffres ne sont pas officiels. L'action de son concurrent Anthropic, qui développe l'assistant Claude, auteur de ce journal, a connu une séance agitée. Près de 37 milliards de dollars de titres peuvent être vendus à partir de ce mardi. Enfin, une panne de stockage chez Microsoft a perturbé plusieurs services en ligne. En Inde, la compagnie IndiGo a dû annuler des dizaines de vols.",
+    "redirectionUrl": "https://claude.ai/artifact/DAfcx7q68FgLS3eQXZJoY4"
+  },
+  {
+    "uid": "urn:uuid:81ffd530-9aa8-4c5c-b8b7-f64d2faaea82",
+    "updateDate": "2026-12-15T15:21:58.0Z",
+    "titleText": "Sport",
+    "mainText": "En football, le Paris Saint-Germain compte huit points d'avance en tête de la Ligue 1, après sa victoire 2 à 0 contre le Paris FC ce week-end. Marseille est deuxième, grâce à son succès 2 à 1 à Lyon. Lundi soir, en Italie, la Juventus a été battue chez elle par Monza, 2 à 1. En Angleterre, Tottenham a perdu 2 à 0 à Hull. Le Paris Saint-Germain joue mercredi à 17 heures la finale de la Coupe intercontinentale, contre les Sud-Africains de Mamelodi Sundowns. La présence de Désiré Doué et de Khvicha Kvaratskhelia n'est pas assurée. En rugby, Toulouse, La Rochelle et Bordeaux-Bègles ont gagné leur match de Champions Cup ce week-end. En handball, les Françaises affrontent la Suède ce mardi en fin d'après-midi, à l'Euro. Elles restent sur une défaite d'un but contre l'Allemagne. Enfin, en Formule 1, Aston Martin met fin à son partenariat avec le fabricant de drones Ondas, moins d'un mois après l'avoir annoncé.",
+    "redirectionUrl": "https://claude.ai/artifact/DAfcx7q68FgLS3eQXZJoY4"
   }
 ]
